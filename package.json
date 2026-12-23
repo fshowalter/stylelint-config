@@ -1,8 +1,12 @@
 {
-  "name": "stylelint-config-frank",
-  "version": "1.0.0",
+  "name": "@fshowalter/stylelint-config",
+  "version": "0.0.0-development",
   "description": "Shared stylelint config and CLI for Frank's frontend projects.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fshowalter/stylelint-config.git"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js"
@@ -29,10 +33,14 @@
     "stylelint-order": "9.0.0"
   },
   "devDependencies": {
+    "@fshowalter/eslint-config": "1.0.0",
     "@types/node": "26.6.12",
-    "eslint-config-frank": "git+https://github.com/fshowalter/eslint-config-frank.git",
     "knip": "6.57.0",
     "prettier": "3.10.3",
     "typescript": "6.0.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

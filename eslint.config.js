@@ -1,4 +1,4 @@
-import frank from "eslint-config-frank";
+import frank from "@fshowalter/eslint-config";
 
 export default frank({
   restrictParentImports: false,
