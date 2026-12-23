@@ -19,8 +19,8 @@
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "knip": "knip",
-    "lint": "eslint .",
-    "lint:fix": "eslint --fix .",
+    "lint": "eslint-frank",
+    "lint:fix": "eslint-frank --fix",
     "check": "tsc"
   },
   "dependencies": {
@@ -29,14 +29,10 @@
     "stylelint-order": "9.0.0"
   },
   "devDependencies": {
-    "@eslint/js": "10.0.1",
     "@types/node": "26.6.12",
-    "eslint": "10.17.0",
-    "eslint-plugin-perfectionist": "5.14.0",
-    "eslint-plugin-unicorn": "81.0.2",
+    "eslint-config-frank": "git+https://github.com/fshowalter/eslint-config-frank.git",
     "knip": "6.57.0",
     "prettier": "3.10.3",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0"
+    "typescript": "6.0.3"
   }
 }
