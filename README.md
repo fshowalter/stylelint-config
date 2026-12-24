@@ -1,17 +1,17 @@
-# stylelint-config-frank
+# @fshowalter/stylelint-config
 
 Shared stylelint config, dependencies and CLI for my frontend projects.
 
 ## Install
 
 ```
-npm install -D git+https://github.com/fshowalter/stylelint-config-frank.git
+npm install -D @fshowalter/stylelint-config
 ```
 
 `stylelint.config.js`:
 
 ```js
-export { default } from "stylelint-config-frank";
+export { default } from "@fshowalter/stylelint-config";
 ```
 
 `package.json` scripts:
