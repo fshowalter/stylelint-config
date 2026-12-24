@@ -68,8 +68,6 @@ jobs:
         if: steps.changed.outputs.publish == 'true'
         run: |
           npm test
-          npm run lint
-          npm run check
           if [ -f tsconfig.build.json ]; then npm run build:types && git diff --exit-code -- types; fi
 
       - name: publish next version

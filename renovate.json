@@ -15,11 +15,6 @@
     {
       "matchDepTypes": ["peerDependencies"],
       "enabled": false
-    },
-    {
-      "matchPackageNames": ["@fshowalter/**"],
-      "minimumReleaseAge": null,
-      "automerge": true
     }
   ]
 }
