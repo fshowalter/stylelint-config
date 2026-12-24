@@ -1,11 +1,13 @@
 # @fshowalter/stylelint-config
 
-Shared stylelint config, dependencies and CLI for my frontend projects.
+Shared stylelint config and plugins for my frontend projects.
 
 ## Install
 
+stylelint is a peer dependency, so install it alongside:
+
 ```
-npm install -D @fshowalter/stylelint-config
+npm install -D stylelint @fshowalter/stylelint-config
 ```
 
 `stylelint.config.js`:
@@ -17,8 +19,9 @@ export { default } from "@fshowalter/stylelint-config";
 `package.json` scripts:
 
 ```json
-"stylelint": "stylelint-frank",
-"stylelint:fix": "stylelint-frank --fix"
+"stylelint": "stylelint \"src/**/*.css\"",
+"stylelint:fix": "stylelint --fix \"src/**/*.css\""
 ```
 
-`stylelint-frank` runs stylelint on `src/**/*.css` unless you pass files or globs, and forwards every other option (`--fix`, `--formatter`, …).
+The plugins (stylelint-config-standard, stylelint-order) come with this
+package; stylelint itself is the project's own.

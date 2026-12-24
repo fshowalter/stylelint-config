@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import path from "node:path";
 import { describe, it } from "node:test";
 import stylelint from "stylelint";
 
@@ -75,5 +76,30 @@ describe("config", () => {
 
       assert.deepEqual(rules, []);
     });
+  });
+});
+
+describe("as a project's stylelint.config.js", () => {
+  // test/stylelint.config.js re-exports the config, the way consumers do.
+  const cwd = import.meta.dirname;
+
+  /**
+   * Lints a fixture file, letting stylelint find the config itself.
+   * @param {string} file
+   */
+  async function lintFile(file) {
+    return stylelint.lint({ cwd, files: [path.join("fixtures", file)] });
+  }
+
+  it("passes a clean file", async () => {
+    const { errored } = await lintFile("good.css");
+
+    assert.equal(errored, false);
+  });
+
+  it("fails a file that breaks the rules", async () => {
+    const { errored } = await lintFile("bad.css");
+
+    assert.equal(errored, true);
   });
 });
