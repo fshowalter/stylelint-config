@@ -11,36 +11,36 @@
   "exports": {
     ".": "./index.js"
   },
-  "bin": {
-    "stylelint-frank": "./bin/stylelint-frank.js"
-  },
   "files": [
-    "index.js",
-    "bin"
+    "index.js"
   ],
   "scripts": {
     "test": "node --test test/*.test.js",
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "knip": "knip",
-    "lint": "eslint-frank",
-    "lint:fix": "eslint-frank --fix",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
     "check": "tsc"
   },
   "dependencies": {
-    "stylelint": "18.2.0",
     "stylelint-config-standard": "41.1.0",
     "stylelint-order": "9.0.0"
   },
   "devDependencies": {
-    "@fshowalter/eslint-config": "1.0.0",
+    "@fshowalter/eslint-config": "2.0.0",
     "@types/node": "26.6.12",
+    "eslint": "10.17.0",
     "knip": "6.57.0",
     "prettier": "3.10.3",
+    "stylelint": "18.2.0",
     "typescript": "6.0.3"
   },
   "publishConfig": {
     "access": "public",
     "provenance": true
+  },
+  "peerDependencies": {
+    "stylelint": "^18.0.0"
   }
 }
