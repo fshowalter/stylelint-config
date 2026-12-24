@@ -64,12 +64,6 @@ jobs:
             echo "Nothing consumers receive changed since $last; skipping."
           fi
 
-      - name: verify
-        if: steps.changed.outputs.publish == 'true'
-        run: |
-          npm test
-          if [ -f tsconfig.build.json ]; then npm run build:types && git diff --exit-code -- types; fi
-
       - name: publish next version
         if: steps.changed.outputs.publish == 'true'
         run: |

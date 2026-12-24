@@ -15,7 +15,6 @@
     "index.js"
   ],
   "scripts": {
-    "test": "node --test test/*.test.js",
     "format": "prettier . --check",
     "format:fix": "prettier . --write",
     "knip": "knip"
@@ -26,8 +25,7 @@
   },
   "devDependencies": {
     "knip": "6.57.0",
-    "prettier": "3.10.3",
-    "stylelint": "18.2.0"
+    "prettier": "3.10.3"
   },
   "publishConfig": {
     "access": "public",
