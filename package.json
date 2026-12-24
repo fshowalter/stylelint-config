@@ -16,15 +16,13 @@
   ],
   "scripts": {
     "format": "prettier . --check",
-    "format:fix": "prettier . --write",
-    "knip": "knip"
+    "format:fix": "prettier . --write"
   },
   "dependencies": {
     "stylelint-config-standard": "41.1.0",
     "stylelint-order": "9.0.0"
   },
   "devDependencies": {
-    "knip": "6.57.0",
     "prettier": "3.10.3"
   },
   "publishConfig": {
