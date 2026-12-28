@@ -13,7 +13,14 @@ export default {
     "at-rule-no-unknown": [
       true,
       {
-        ignoreAtRules: ["theme", "layer", "utility", "component"],
+        ignoreAtRules: [
+          "theme",
+          "layer",
+          "utility",
+          "component",
+          "custom-variant",
+          "variant",
+        ],
       },
     ],
     "custom-property-empty-line-before": null,
